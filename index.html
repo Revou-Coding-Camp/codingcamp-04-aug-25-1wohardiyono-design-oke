@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coding Camp - Sujiwo Hardiyono</title>
+
+ <!-- CSS External Link -->
+    <link rel="stylesheet" href="css\style.css">
+
+    <!-- Tailwind CSS Link -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    
+
+</head>
+<body class="">
+    <!-- Main Header -->
+    <header class="text-center bg-gray-800 text-white p-5">
+        <h1 class="text-3xl font-bold">Todo List Application</h1>
+    </header>
+
+    <!-- Main Containt -->
+    <main class="px-[16px] py-[24px]">
+        <form>
+            <div class="flex justify-center mt-5 mb-5">
+                <input type="text" id="todo-input" placeholder="Add a new todo" class="border p-2 w-1/2" bg-red-500>
+                <input type="date" id="date-input" placeholder="Add a new todo" class="border p-2 w-1/2" bg-blue-500">
+                <button type="button" onclick="validateForm();"
+                    
+                    class="ml-2 bg-blue-500 text-white p-2">Add Todo</button>
+            </div>
+            <ul <ul id="todo-list" class="mt-5 list-disc list-inside"></ul></ul>
+        </form>
+
+        <!-- Action section -->
+         <section class="flex justify-between">
+            <button id="filter-button" class="rounded-[4px] bg-yellow-500 text-white p-2">Filter</button>
+            <button onclick="deleteAllTodos()"class="rounded-[4px] bg-red-500 text-white p-2" id="delete-all-button"
+            >Delete All</button>
+        </section>
+
+        <!-- To Do List Section-->
+         <section id="todo-list" class="mt-5">
+             <!-- List Dummy -->
+            <div>
+                <p class="text-gray-700">No todos added yet.</p> 
+            </div>
+                
+            
+            </section>      
+            </main>
+
+    <!-- Footer content -->
+    <footer>
+        <p class="text-center bg-gray-800 text-white p-5">© 2025 Todo List Application</p>
+        </div>
+    </footer>
+
+
+    <!-- JavaScript External Link -->
+    <link rel="stylesheet" href="css/style.css">
+<script src="js\script.js"></script>
+
+    
+</body>
+</html>
